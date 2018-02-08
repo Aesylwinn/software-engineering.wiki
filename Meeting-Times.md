@@ -1,0 +1,1 @@
+The whole team meets at Dirac every Wednesday at 6:30
