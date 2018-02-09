@@ -1,1 +1,27 @@
-Needs to be updated every 3-4 days.
+### As a user I can open a web application.
+ - ~~Create Qt project for a desktop app~~
+ - ~~Create main page~~
+***
+
+###  As a user I can open an Android application.
+ - ~~Create Qt project for a mobile app~~
+***
+
+### As a user I can add my interests.
+
+***
+
+### As a user I can view/edit my interests.
+
+***
+
+### As a user I can find my interests.
+ - Set up a database
+ - Create table for interests
+***
+
+### As a user I can find interesting events.
+
+***
+
+### As a user I can get randomly matched with others attending an event.
