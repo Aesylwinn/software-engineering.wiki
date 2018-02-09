@@ -16,8 +16,8 @@
 ***
 
 ### As a user I can find my interests.
- - Set up a database
- - Create table for interests
+ - ~~Set up a database~~
+ - ~~Create table for interests~~
 ***
 
 ### As a user I can find interesting events.
