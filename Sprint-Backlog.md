@@ -22,6 +22,7 @@
 
 ### As a user I can find interesting events.
  - ~~Create date class for adding event date and time~~
+ - ~~Create time class for handling event time~~
  - ~~Create interest class~~
  - ~~Create venue class~~
 ***
