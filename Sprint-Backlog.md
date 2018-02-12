@@ -9,6 +9,7 @@
 
 ### As a user I can add my interests.
  - Create interests page
+ - Create basic server that listens for connections
 ***
 
 ### As a user I can view/edit my interests.
