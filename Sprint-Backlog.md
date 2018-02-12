@@ -8,11 +8,11 @@
 ***
 
 ### As a user I can add my interests.
-
+ - Create interests page
 ***
 
 ### As a user I can view/edit my interests.
-
+ - Create interest editing page
 ***
 
 ### As a user I can find my interests.
