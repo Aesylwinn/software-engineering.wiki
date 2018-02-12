@@ -2,6 +2,7 @@
  - ~~Create Qt project for a desktop app~~
  - ~~Create main page~~
  - Create Form for the user to fill out interest
+ - Set up unit testing
 ***
 
 ###  As a user I can open an Android application.
