@@ -19,7 +19,7 @@ Before continuing on an existing branch, you should always pull in others change
 1. `git checkout ExistingBranch`
 2. `git fetch origin ExistingBranch`
 3. `git merge origin/ExistingBranch` (you may get merge conflicts, see below)
-4. `git fetch origin master`
+4. `git fetch origin master` (fetch and merge master at this point only if you are working on a new feature)
 5. `git merge origin/master` (you may get merge conflicts, see below)
 6. `git push origin ExistingBranch` (this is important if you had to fix conflicts)
 
