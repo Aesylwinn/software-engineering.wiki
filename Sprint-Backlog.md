@@ -1,6 +1,7 @@
 ### As a user I can open a web application.
  - ~~Create Qt project for a desktop app~~
  - ~~Create main page~~
+ - Create Sign in/create account page
  - Create Form for the user to fill out interest
  - Set up unit testing
 ***
