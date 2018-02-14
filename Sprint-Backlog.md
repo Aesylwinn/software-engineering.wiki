@@ -2,8 +2,8 @@
  - ~~Create Qt project for a desktop app~~
  - ~~Create main page~~
  - ~~Create Sign in/create account page~~
+ - ~~Set up unit testing~~
  - Create Form for the user to fill out interest
- - Set up unit testing
 ***
 
 ###  As a user I can open an Android application.
@@ -13,10 +13,12 @@
 ### As a user I can add my interests.
  - Create interests page
  - Create basic server that listens for connections
+ - Add ability to send messages from the client to the server
 ***
 
 ### As a user I can view/edit my interests.
  - Create interest editing page
+ - Add ability to send messages from the server to the client
 ***
 
 ### As a user I can find my interests.
