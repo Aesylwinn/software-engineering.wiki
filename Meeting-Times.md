@@ -12,3 +12,4 @@ The whole team meets at Dirac on Wednesday at 6:30
 | Kyle and Yianni        | Monday    2/12 | 1:40    | 3:15    |
 | Darius and Parker      | Tuesday   2/13 | 8       | 10:30   |
 | Anthony and Kyle       | Wednesday 2/14 | 12:50   | 2:20    |
+| Darius and Parker      | Thursday  2/15 | 8:30    | 10:30   |
