@@ -31,6 +31,8 @@
  - ~~Create time class for handling event time~~
  - ~~Create interest class~~
  - ~~Create venue class~~
+ - ~~Create specialized RecurringTime class~~
+ - Create specialized TimePoint class
 ***
 
 ### As a user I can get randomly matched with others attending an event.
