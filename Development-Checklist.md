@@ -31,14 +31,14 @@ After development, you need to push your changes to the server:
 
 Handling conflicts can get messy. When in doubt, ask for help! You need to to combine any changes you made with the changes made by another, which may require collaboration with the individual that made them.
 
-# Git Usage
+## Git Usage
 
 Please create a new branch. Do not attempt to directly push to the master
 branch. For sanity reasons, protections have been enabled to prevent this.
 Instead, push your new branch to github. You can then create a pull request on
 github and merge the branch into master.
 
-# Useful Git Commands
+## Useful Git Commands
 
 To create a new branch (off of the currently selected branch):
 
