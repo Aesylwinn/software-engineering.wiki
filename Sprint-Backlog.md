@@ -2,6 +2,7 @@
  - ~~Create profile fields in database table~~
  - ~~Create database table for log in information~~
  - Add server ability to log in to profile
+***
 
 ### As a user I can open a web application.
  - ~~Create Qt project for a desktop app~~
