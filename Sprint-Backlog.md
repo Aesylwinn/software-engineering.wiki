@@ -1,3 +1,8 @@
+### As a user I can log in to my user profile
+ - ~~Create profile fields in database table~~
+ - ~~Create database table for log in information~~
+ - Add server ability to log in to profile
+
 ### As a user I can open a web application.
  - ~~Create Qt project for a desktop app~~
  - ~~Create main page~~
@@ -33,6 +38,7 @@
  - ~~Create venue class~~
  - ~~Create specialized RecurringTime class~~
  - Create specialized TimePoint class
+ - Finalize Event fields and details on database table
 ***
 
 ### As a user I can get randomly matched with others attending an event.
