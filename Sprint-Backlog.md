@@ -1,6 +1,8 @@
 ### As a user I can log in to my user profile
  - ~~Create profile fields in database table~~
  - ~~Create database table for log in information~~
+ - ~~Add ability for client to connect to server~~
+ - Add ability for client to login to server
  - Add server ability to log in to profile
 ***
 
@@ -17,6 +19,7 @@
 ***
 
 ### As a user I can add my interests.
+ - Create popup to create an interest
  - Create interests page
  - Create basic server that listens for connections
  - Add ability to send messages from the client to the server
