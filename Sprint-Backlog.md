@@ -6,14 +6,6 @@
  - Add server ability to log in to profile
 ***
 
-### As a user I can open a web application.
- - ~~Create Qt project for a desktop app~~
- - ~~Create main page~~
- - ~~Create Sign in/create account page~~
- - ~~Set up unit testing~~
- - Create Form for the user to fill out interest
-***
-
 ###  As a user I can open an Android application.
  - ~~Create Qt project for a mobile app~~
 ***
@@ -26,8 +18,8 @@
 ***
 
 ### As a user I can view/edit my interests.
- - Create interest editing page
  - Add ability to send messages from the server to the client
+ - Create Form for the user to fill out interest
 ***
 
 ### As a user I can find my interests.
