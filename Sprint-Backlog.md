@@ -4,10 +4,7 @@
  - ~~Add ability for client to connect to server~~
  - Add ability for client to login to server
  - Add server ability to log in to profile
-***
-
-###  As a user I can open an Android application.
- - ~~Create Qt project for a mobile app~~
+ - Add ability to store/compare a password in the database from the server
 ***
 
 ### As a user I can add my interests.
