@@ -8,7 +8,7 @@
 ***
 
 ### As a user I can add my interests.
- - Create popup to create an interest
+ - ~~Create popup to create an interest~~
  - Create interests page
  - Create basic server that listens for connections
  - Add ability to send messages from the client to the server
