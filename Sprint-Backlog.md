@@ -7,6 +7,11 @@
  - Add ability to store/compare a password in the database from the server
 ***
 
+### As a user, when I access the application my client can request data from the database via the server
+ - ~~Establish connection between client and server~~
+ - Establish connection between database and server
+***
+
 ### As a user I can add my interests.
  - ~~Create popup to create an interest~~
  - Create interests page
