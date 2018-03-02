@@ -9,6 +9,9 @@
 
 ### As a user, when I access the application my client can request data from the database via the server
  - ~~Establish connection between client and server~~
+ - ~~Set up database library~~
+ - ~~Get a standardized way of sending request from client to server~~
+ - Implement a standardized way of sending responses from server to client
  - Establish connection between database and server
 ***
 
