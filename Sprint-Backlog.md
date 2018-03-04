@@ -11,6 +11,7 @@
  - ~~Establish connection between client and server~~
  - ~~Set up database library~~
  - ~~Get a standardized way of sending request from client to server~~
+ - Create a database connection class to handle requests more stremlined
  - Implement a standardized way of sending responses from server to client
  - Establish connection between database and server
 ***
