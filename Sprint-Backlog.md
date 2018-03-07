@@ -12,19 +12,19 @@
  - ~~Set up database library~~
  - ~~Get a standardized way of sending request from client to server~~
  - Create a database connection class to handle requests more stremlined
- - Implement a standardized way of sending responses from server to client
- - Establish connection between database and server
+ - ~~Implement a standardized way of sending responses from server to client~~
+ - ~~Establish connection between database and server~~
 ***
 
 ### As a user I can add my interests.
  - ~~Create popup to create an interest~~
  - Create interests page
- - Create basic server that listens for connections
- - Add ability to send messages from the client to the server
+ - ~~Create basic server that listens for connections~~
+ - ~~Add ability to send messages from the client to the server~~
 ***
 
 ### As a user I can view/edit my interests.
- - Add ability to send messages from the server to the client
+ - ~~Add ability to send messages from the server to the client~~
  - Create Form for the user to fill out interest
 ***
 
