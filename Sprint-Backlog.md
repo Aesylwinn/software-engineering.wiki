@@ -39,6 +39,7 @@
  - ~~Create interest class~~
  - ~~Create venue class~~
  - ~~Create specialized RecurringTime class~~
+ - ~~Create event class~~
  - Create specialized TimePoint class
  - Finalize Event fields and details on database table
 ***
