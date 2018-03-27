@@ -22,8 +22,14 @@
  - ~~Create venue class~~
  - ~~Create specialized RecurringTime class~~
  - ~~Create event class~~
- - Create specialized TimePoint class
  - Finalize Event fields and details on database table
+ - ~~Create network packets for requesting/sending suggested events~~
+***
+
+### As a user I can host events.
+ - Create gui for creating a host
+ - Create network packets for host creation
+ - Notify client if the user is a host
 ***
 
 ### As a user I can get randomly matched with others attending an event.
