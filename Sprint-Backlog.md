@@ -32,4 +32,9 @@
  - Notify client if the user is a host
 ***
 
+### As a user, my information is secure
+ - Hash passwords
+ - Encrypt connection
+***
+
 ### As a user I can get randomly matched with others attending an event.
