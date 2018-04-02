@@ -4,6 +4,9 @@
 * As a user I can log in to my user profile.
 * As a user I can create an account.
 * As a user, when I access the application my client can request data from the database via the server.
+* As a mobile user, I can login.
+* As a mobile user, I can create an account.
+* As a mobile user, I can create an event.
 
 # TODO:
 * As a user I can add my interests.
