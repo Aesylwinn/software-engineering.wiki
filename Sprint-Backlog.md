@@ -37,4 +37,14 @@
  - Encrypt connection
 ***
 
+### As a mobile user, I can see interesting events
+ - Display event info to user in mobile app
+***
+
+### As a mobile user, I can choose to attend an event
+***
+
+### As a mobile User, I can see what events I am attending
+***
+
 ### As a user I can get randomly matched with others attending an event.
