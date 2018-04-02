@@ -14,7 +14,7 @@
 ***
 
 ### As a user I can host events.
- - Create gui for creating a host
+ - ~~Create gui for creating a host~~
  - ~~Create network packets for host creation~~
  - ~~Notify client if the user is a host~~
 ***
@@ -25,7 +25,7 @@
 ***
 
 ### As a mobile user, I can see interesting events
- - Display event info to user in mobile app
+ - ~~Display event info to user in mobile app~~
 ***
 
 ### As a mobile user, I can choose to attend an event
