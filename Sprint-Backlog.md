@@ -12,6 +12,7 @@
 
 ### As a user, I can view what events I am attending
 ***
+ - ~~Create table for events to be displayed~~
 
 ### As a user I can host events.
  - ~~Create gui for creating a host~~
