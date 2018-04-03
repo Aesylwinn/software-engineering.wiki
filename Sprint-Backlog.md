@@ -36,3 +36,5 @@
 ***
 
 ### As a user I can get randomly matched with others attending an event.
+ - ~~Create gui page for user to see matches~~
+***
