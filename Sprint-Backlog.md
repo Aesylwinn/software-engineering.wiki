@@ -8,6 +8,7 @@
  - ~~Finalize Event fields and details on database table~~
  - ~~Create network packets for requesting/sending suggested events~~
  - Display events to users
+ - ~~Create EventList class to choose a specified amount of events~~
 ***
 
 ### As a user, I can view what events I am attending
