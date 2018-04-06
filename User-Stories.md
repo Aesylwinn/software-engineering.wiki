@@ -7,10 +7,11 @@
 * As a mobile user, I can login.
 * As a mobile user, I can create an account.
 * As a mobile user, I can create an event.
-
-# TODO:
-* As a user I can add my interests.
-* As a user I can view/edit my interests.
-* As a user I can find my interests.
 * As a user I can find interesting events.
+* As a user, I can view what events I am attending
+* As a user I can host events.
+* As a user, my password is secure
+* As a mobile user, I can see interesting events
+* As a mobile user, I can choose to attend an event
+* As a mobile User, I can see what events I am attending
 * As a user I can get randomly matched with others attending an event.
