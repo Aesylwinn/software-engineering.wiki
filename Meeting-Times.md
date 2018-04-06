@@ -28,3 +28,4 @@ The whole team meets at Dirac on Wednesday at 6:30
 | Full group             | Monday    3/26 | 6:45    | 8:00    |
 | Darius and Parker      | Thursday  3/29 | 8:15    | 10:40   |
 | Darius, Jake, Kyle, and Parker | Monday    |4/2 | 6:45    | 8:00    |
+| Darius and Parker      | Thursday  4/5  | 8:15    | 10:40   |
